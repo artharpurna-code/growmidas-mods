@@ -1,0 +1,10 @@
+{
+  "name": "cache-tracker",
+  "version": "1.0.0",
+  "description": "Tracks this session's prompt-cache warmth, estimates the cost of a cold rewrite, keeps a chosen session warm, and lists every local session on one board",
+  "author": {
+    "name": "Growmidas Labs",
+    "url": "https://github.com/artharpurna-code/growmidas-mods"
+  },
+  "license": "MIT"
+}

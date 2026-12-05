@@ -1,0 +1,10 @@
+{
+  "name": "focus-meter",
+  "version": "1.0.0",
+  "description": "A progress bar for a stated goal, built from Claude's own task checklist, with elapsed time, an ETA, and every open session's goal in one pane",
+  "author": {
+    "name": "Growmidas Labs",
+    "url": "https://github.com/artharpurna-code/growmidas-mods"
+  },
+  "license": "MIT"
+}

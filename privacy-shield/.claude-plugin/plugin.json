@@ -1,0 +1,10 @@
+{
+  "name": "privacy-shield",
+  "version": "1.0.0",
+  "description": "Masks keys, personal details and business figures on screen and keeps sensitive files closed while you record your screen",
+  "author": {
+    "name": "Growmidas Labs",
+    "url": "https://github.com/artharpurna-code/growmidas-mods"
+  },
+  "license": "MIT"
+}

@@ -1,0 +1,4 @@
+{
+  "description": "Cache Tracker hooks module",
+  "modules": ["./index.mjs"]
+}

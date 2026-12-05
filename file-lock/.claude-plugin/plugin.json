@@ -1,0 +1,10 @@
+{
+  "name": "file-lock",
+  "version": "1.0.0",
+  "description": "Asks before Claude edits a file another open session touched recently, so two sessions in the same repo don't overwrite each other",
+  "author": {
+    "name": "Growmidas Labs",
+    "url": "https://github.com/artharpurna-code/growmidas-mods"
+  },
+  "license": "MIT"
+}

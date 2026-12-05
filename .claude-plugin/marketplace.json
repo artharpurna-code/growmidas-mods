@@ -1,0 +1,29 @@
+{
+  "name": "growmidas-mods",
+  "description": "Growmidas Mods: four Claude Code mods for running many sessions at once — prompt-cache cost tracking, a goal progress bar, a same-file collision guard, and a screen-recording privacy filter",
+  "owner": {
+    "name": "Growmidas Labs"
+  },
+  "plugins": [
+    {
+      "name": "cache-tracker",
+      "source": "./cache-tracker",
+      "description": "Shows whether this session's prompt cache is warm or cold, what letting it go cold would cost to rewrite, keeps a big session warm on request, and lists every local session on one board (/sessions)"
+    },
+    {
+      "name": "focus-meter",
+      "source": "./focus-meter",
+      "description": "A progress bar for a stated goal, built from Claude's own task checklist: tasks done, elapsed time, an ETA, and every open session's goal in one pane (/focus)"
+    },
+    {
+      "name": "file-lock",
+      "source": "./file-lock",
+      "description": "Asks before Claude edits a file another open session touched recently, so two sessions in the same repo don't silently overwrite each other (/filelock)"
+    },
+    {
+      "name": "privacy-shield",
+      "source": "./privacy-shield",
+      "description": "Masks keys, personal details and business figures on screen and keeps sensitive files closed while you record your screen (/shield)"
+    }
+  ]
+}

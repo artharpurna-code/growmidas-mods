@@ -1,0 +1,4 @@
+{
+  "description": "File Lock hooks module",
+  "modules": ["./index.mjs"]
+}
